@@ -46,7 +46,21 @@ To transform inventory data into meaningful insights that support better stock m
 
 Author
 
-Hope Obianuju Ewo
+Hope Obianujunwa
+
+Data Analytics Learner | Excel Dashboard Projects
+
+## Dashboard Preview
+
+### Dashboard – Top Section
+![Dashboard_Top](Inventory_Dashboard_Top.png)
+
+### Dashboard – Middle Section
+![Dashboard Middle](Inventory_Dashboard_Middle.png)
+
+### Dashboard – Bottom Section
+![Dashboard Bottom](Inventory_Dashboard_Bottom.png)
+
 
 Data Analytics Learner | Excel Dashboard Projects
 
