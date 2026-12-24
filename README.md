@@ -48,7 +48,7 @@ Author
 
 Hope Obianujunwa
 
-Data Analytics Learner | Excel Dashboard Projects
+Data Analytics Learner | Excel Dashboard Project
 
 ## Dashboard Preview
 
@@ -61,6 +61,4 @@ Data Analytics Learner | Excel Dashboard Projects
 ### Dashboard – Bottom Section
 ![Dashboard Bottom](Inventory_Dashboard_Bottom.png)
 
-
-Data Analytics Learner | Excel Dashboard Projects
 
